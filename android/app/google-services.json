@@ -1,0 +1,82 @@
+{
+  "project_info": {
+    "project_number": "707964925012",
+    "project_id": "flutter-46e56",
+    "storage_bucket": "flutter-46e56.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:707964925012:android:ddcedeecdebf59a12769c1",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "707964925012-3t55lapjiudhp3jkdcffkq05gg55qvo5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAifY2M1T6REd1vhafZ2TNuTsAooeasdJs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "707964925012-3t55lapjiudhp3jkdcffkq05gg55qvo5.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "707964925012-ip869i259mmt0k7skhsq6eeoepmhlhlg.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.flutter-application-1"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:707964925012:android:910522bbdb4390e12769c1",
+        "android_client_info": {
+          "package_name": "com.zak.flutterapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "707964925012-3t55lapjiudhp3jkdcffkq05gg55qvo5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAifY2M1T6REd1vhafZ2TNuTsAooeasdJs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "707964925012-3t55lapjiudhp3jkdcffkq05gg55qvo5.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "707964925012-ip869i259mmt0k7skhsq6eeoepmhlhlg.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.flutter-application-1"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>API_KEY</key>
+	<string>AIzaSyCFA5BG7JqQtIin9gTnh9xvSoOMjq2YWUw</string>
+	<key>GCM_SENDER_ID</key>
+	<string>371855762162</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.example.flutterApplication1243</string>
+	<key>PROJECT_ID</key>
+	<string>flutter-46e56</string>
+	<key>STORAGE_BUCKET</key>
+	<string>flutter-simple-auth-543a4.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false/>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false/>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true/>
+	<key>IS_GCM_ENABLED</key>
+	<true/>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true/>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:371855762162:ios:dc3a10e6f3e26600d4666b</string>
+</dict>
+</plist>
